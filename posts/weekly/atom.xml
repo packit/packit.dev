@@ -2,11 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://packit.dev/posts/weekly</id>
     <title>Packit Weekly</title>
-    <updated>2026-11-24T00:00:00.000Z</updated>
+    <updated>2026-11-30T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://packit.dev/posts/weekly"/>
     <subtitle>Weekly updates by Packit</subtitle>
     <icon>https://packit.dev/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Week 48 in Packit]]></title>
+        <id>https://packit.dev/posts/weekly/2026/week-48</id>
+        <link href="https://packit.dev/posts/weekly/2026/week-48"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Week 48 (November 24th – November 30th)]]></summary>
+        <content type="html"><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-48-november-24th--november-30th">Week 48 (November 24th – November 30th)<a href="#week-48-november-24th--november-30th" class="hash-link" aria-label="Direct link to Week 48 (November 24th – November 30th)" title="Direct link to Week 48 (November 24th – November 30th)">​</a></h2><ul><li>We have fixed a bug where Copr dist-git builds were always based on the HEAD commit of the default branch, not the actual commit / PR the build is supposed to be based on. (<a href="https://github.com/packit/packit-service/pull/3227" target="_blank" rel="noopener noreferrer">packit-service#3227</a>)</li></ul>]]></content>
+        <author>
+            <name>Maja Massarini</name>
+            <email>mmassari@redhat.com</email>
+            <uri>https://github.com/majamassarini</uri>
+        </author>
+        <category label="2026-November" term="2026-November"/>
+        <category label="2026" term="2026"/>
+        <category label="November" term="November"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Week 47 in Packit]]></title>
         <id>https://packit.dev/posts/weekly/2026/week-47</id>
