@@ -48,6 +48,7 @@ Submit a Koji build for the selected branch in Fedora dist-git.
       --koji-target TEXT        Koji target to build inside (see `koji list-
                                 targets`).
       --scratch                 Submit a scratch koji build
+      --wait-repo               Wait for repository regeneration after the build.
       --wait / --no-wait        Wait for the build to finish
       --release-suffix TEXT     Specifies release suffix. Allows to override
                                 default generated:{current_time}.{sanitized_curren
