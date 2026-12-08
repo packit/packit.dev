@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpackit_dev=self.webpackChunkpackit_dev||[]).push([[88323],{33744:e=>{e.exports=JSON.parse('{"label":"2026-December","permalink":"/posts/weekly/tags/2026-december","allTagsPath":"/posts/weekly/tags","count":1}')}}]);

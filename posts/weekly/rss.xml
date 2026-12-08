@@ -4,10 +4,22 @@
         <title>Packit Weekly</title>
         <link>https://packit.dev/posts/weekly</link>
         <description>Weekly updates by Packit</description>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Week 49 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-49</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-49</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 49 (December 1st – December 7th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-49-december-1st--december-7th">Week 49 (December 1st – December 7th)<a href="#week-49-december-1st--december-7th" class="hash-link" aria-label="Direct link to Week 49 (December 1st – December 7th)" title="Direct link to Week 49 (December 1st – December 7th)">​</a></h2><ul><li><code>copr_build</code> jobs will now configure <code>runtime_dependencies</code> in the Copr project. By default it will use the values of <code>additional_repos</code>. You may explicitly set it to an empty list or another value to opt-out. (<a href="https://github.com/packit/packit-service/pull/3222" target="_blank" rel="noopener noreferrer">packit-service#3222</a>)</li></ul>]]></content:encoded>
+            <author>lbarczio@redhat.com (Laura Barcziová)</author>
+            <category>2026-December</category>
+            <category>2026</category>
+            <category>December</category>
+        </item>
         <item>
             <title><![CDATA[Week 48 in Packit]]></title>
             <link>https://packit.dev/posts/weekly/2026/week-48</link>

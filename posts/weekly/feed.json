@@ -5,6 +5,23 @@
     "description": "Weekly updates by Packit",
     "items": [
         {
+            "id": "https://packit.dev/posts/weekly/2026/week-49",
+            "content_html": "<h2 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"week-49-december-1st--december-7th\">Week 49 (December 1st – December 7th)<a href=\"#week-49-december-1st--december-7th\" class=\"hash-link\" aria-label=\"Direct link to Week 49 (December 1st – December 7th)\" title=\"Direct link to Week 49 (December 1st – December 7th)\">​</a></h2><ul><li><code>copr_build</code> jobs will now configure <code>runtime_dependencies</code> in the Copr project. By default it will use the values of <code>additional_repos</code>. You may explicitly set it to an empty list or another value to opt-out. (<a href=\"https://github.com/packit/packit-service/pull/3222\" target=\"_blank\" rel=\"noopener noreferrer\">packit-service#3222</a>)</li></ul>",
+            "url": "https://packit.dev/posts/weekly/2026/week-49",
+            "title": "Week 49 in Packit",
+            "summary": "Week 49 (December 1st – December 7th)",
+            "date_modified": "2026-12-08T00:00:00.000Z",
+            "author": {
+                "name": "Laura Barcziová",
+                "url": "https://github.com/lbarcziova"
+            },
+            "tags": [
+                "2026-December",
+                "2026",
+                "December"
+            ]
+        },
+        {
             "id": "https://packit.dev/posts/weekly/2026/week-48",
             "content_html": "<h2 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"week-48-november-24th--november-30th\">Week 48 (November 24th – November 30th)<a href=\"#week-48-november-24th--november-30th\" class=\"hash-link\" aria-label=\"Direct link to Week 48 (November 24th – November 30th)\" title=\"Direct link to Week 48 (November 24th – November 30th)\">​</a></h2><ul><li>We have fixed a bug where Copr dist-git builds were always based on the HEAD commit of the default branch, not the actual commit / PR the build is supposed to be based on. (<a href=\"https://github.com/packit/packit-service/pull/3227\" target=\"_blank\" rel=\"noopener noreferrer\">packit-service#3227</a>)</li></ul>",
             "url": "https://packit.dev/posts/weekly/2026/week-48",
