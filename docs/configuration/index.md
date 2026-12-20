@@ -80,8 +80,9 @@ files_to_sync:
 (*list of dicts*) A list of job definitions for Packit Service: see
 [Packit Service jobs configuration](configuration/jobs) for details.
 
-The `trigger` key of a job accepts exactly one value — it is not a list, and
-multiple triggers cannot be combined in one job.
+The `trigger` key of a job is a string, not a list. Multiple triggers can be
+combined with `|`, for example `trigger: commit | koji_build`; such a job is
+expanded into one job per trigger.
 
 ### Package-specific keys
 #### paths
